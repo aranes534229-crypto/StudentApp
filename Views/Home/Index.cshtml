@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+    <h1 class="display-5 fw-bold">🎓 Welcome to StudentApp</h1>
+    <p class="col-md-8 fs-5 text-muted">
+        A simple ASP.NET Core MVC + EF Core system for managing student records, backed by MySQL.
+    </p>
+    <a class="btn btn-primary btn-lg" asp-controller="Students" asp-action="Index">View Students</a>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 p-3">
+            <h5 class="card-title">📋 Manage Records</h5>
+            <p class="card-text text-muted">Add, edit, and remove student records through a clean interface.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 p-3">
+            <h5 class="card-title">🗄️ MySQL Backed</h5>
+            <p class="card-text text-muted">Data is stored in MySQL and managed through Entity Framework Core.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 p-3">
+            <h5 class="card-title">⚡ Full CRUD</h5>
+            <p class="card-text text-muted">Create, view, edit, and delete — all wired up end to end.</p>
+        </div>
+    </div>
+</div>
